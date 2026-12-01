@@ -1,4 +1,4 @@
-H3>NAME: PYNAM VINODH</H3>
+<H3>NAME: PYNAM VINODH</H3>
 <H3>REGISTER NO: 212223240131</H3>
 <H3>EX. NO.5</H3>
 <H3>DATE:</H3>
@@ -118,7 +118,7 @@ print("Reg.no: 212223240131")
 <H3>OUTPUT:</H3>
 <img width="1005" height="572" alt="image" src="https://github.com/user-attachments/assets/44a95515-a690-4932-a4cb-a2a6ba724a0f" />
 
-Show your code here
+
 
 <H3>Result:</H3>
 Thus , a Radial Basis Function Neural Network is implemented to classify XOR data.
